@@ -224,3 +224,7 @@ __marimo__/
 
 # local references
 reference/
+/compose.yaml
+/Dockerfile
+/PROJECT_REVIEW.md
+/01.md
